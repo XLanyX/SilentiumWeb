@@ -1,0 +1,17 @@
+{
+  "nickname": "X_Lany_X",
+  "uuid": "8978011c-ed91-451e-b183-d417b381b9cb",
+  "status": "Основатель",
+  "description": "???",
+  "card_author": "MegaPiska",
+  "card_shadow": true,
+  "social_media": {
+    "LanySpace": {
+      "name": "LanySpace",
+      "icon": "lanyspace",
+      "link": "https://xlanyx.github.io/LanySpace/"
+    }
+  },
+  "online": false,
+  "priority": 1
+}
